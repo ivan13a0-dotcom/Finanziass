@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/llIngresosRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#E3F2FD">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tus Ingresos"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#0D47A1"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- Buscador -->
+    <EditText
+        android:id="@+id/etBuscarIngresos"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Buscar (monto o descripción)"
+        android:padding="12dp"
+        android:background="@android:drawable/edit_text"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- Lista -->
+    <ListView
+        android:id="@+id/lvIngresos"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:divider="@android:color/darker_gray"
+        android:dividerHeight="1dp"
+        android:layout_weight="1"/>
+
+    <!-- Botón agregar -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnAgregarIngreso"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Agregar ingreso"
+        android:textAllCaps="false"
+        android:textColor="@android:color/white"
+        android:layout_marginTop="12dp"
+        style="@style/Widget.MaterialComponents.Button"
+        android:backgroundTint="#0D47A1"/>
+</LinearLayout>

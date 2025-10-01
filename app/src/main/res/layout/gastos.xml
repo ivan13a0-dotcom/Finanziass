@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/llGastosRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#FFEBEE">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tus Gastos"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#B71C1C"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- Buscador -->
+    <EditText
+        android:id="@+id/etBuscarGastos"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Buscar (monto o descripción)"
+        android:padding="12dp"
+        android:background="@android:drawable/edit_text"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- Lista -->
+    <ListView
+        android:id="@+id/lvGastos"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:divider="@android:color/darker_gray"
+        android:dividerHeight="1dp"
+        android:layout_weight="1"/>
+
+    <!-- Botón agregar -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnAgregarGasto"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Agregar gasto"
+        android:textAllCaps="false"
+        android:textColor="@android:color/white"
+        android:layout_marginTop="12dp"
+        style="@style/Widget.MaterialComponents.Button"
+        android:backgroundTint="#B71C1C"/>
+</LinearLayout>

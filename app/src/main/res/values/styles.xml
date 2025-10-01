@@ -1,0 +1,42 @@
+<resources>
+    <!-- Estilo base V2 para botones de calculadora -->
+    <style name="CalculatorButtonV2">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item> <!-- Se ajustará al contenido y padding -->
+        <item name="android:layout_columnWeight">1</item> <!-- Distribución equitativa por defecto -->
+        <item name="android:layout_gravity">fill</item>
+        <item name="android:textSize">28sp</item> <!-- Texto más grande en botones -->
+        <item name="android:fontFamily">sans-serif-medium</item> <!-- Un poco más de peso -->
+        <item name="android:paddingTop">20dp</item> <!-- Más padding para botones más altos -->
+        <item name="android:paddingBottom">20dp</item>
+        <item name="cornerRadius">24dp</item> <!-- Esquinas redondeadas, ajusta a tu gusto (100dp para circular) -->
+        <item name="android:layout_margin">6dp</item> <!-- Margen entre botones -->
+        <item name="android:elevation">2dp</item> <!-- Sombra sutil -->
+    </style>
+
+    <color name="ripple_material_light_transparent">#20000000</color> <!-- Ejemplo de color ripple -->
+
+    <style name="CalculatorButtonV2.Numeric" parent="CalculatorButtonV2">
+        <item name="android:backgroundTint">#FFFFFF</item> <!-- Blanco o gris muy claro -->
+        <item name="android:textColor">#333333</item>
+    </style>
+
+    <style name="CalculatorButtonV2.Operator" parent="CalculatorButtonV2">
+        <item name="android:backgroundTint">#77A6F7</item> <!-- Un azul más suave y moderno -->
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textSize">32sp</item> <!-- Los operadores pueden ser más grandes -->
+    </style>
+
+    <style name="CalculatorButtonV2.Function" parent="CalculatorButtonV2">
+        <item name="android:backgroundTint">#E8EAF6</item> <!-- Un lavanda/gris muy claro -->
+        <item name="android:textColor">#5C6BC0</item> <!-- Un color índigo/azul para el texto -->
+    </style>
+
+    <style name="CalculatorButtonV2.Equals" parent="CalculatorButtonV2.Operator">
+        <item name="android:backgroundTint">#4CAF50</item> <!-- Verde para Igual -->
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:layout_height">0dp</item> <!-- Para que ocupe el mismo alto que los demás -->
+        <item name="android:layout_gravity">fill_vertical</item>
+        <!-- Puedes hacerlo que ocupe más altura si es necesario o darle un estilo único -->
+    </style>
+</resources>
